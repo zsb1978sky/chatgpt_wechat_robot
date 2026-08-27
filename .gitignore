@@ -17,3 +17,7 @@
 config.json
 storage.json
 vendor
+
+# Build output
+/wechatbot
+run.log

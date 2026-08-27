@@ -1,0 +1,11 @@
+{
+  "name": "chatgpt_wechat_robot",
+  "install": "go mod download && go build -o wechatbot ./main.go && cp --update=none config.dev.json config.json",
+  "terminals": [
+    {
+      "name": "wechatbot",
+      "command": "./wechatbot",
+      "description": "Runs the WeChat<->ChatGPT bot. On start it contacts WeChat and prints a login QR code to scan with a real WeChat account. Set the OpenAI key via config.json (api_key) or the APIKEY env var for GPT replies."
+    }
+  ]
+}
